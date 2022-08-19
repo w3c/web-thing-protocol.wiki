@@ -9,6 +9,7 @@
 - [Web Thing Protocol Use Cases & Requirements](https://w3c.github.io/web-thing-protocol/requirements) (Draft)
 
 ## Meetings
-- [TPAC 2022](https://github.com/w3c/web-thing-protocol/wiki/TPAC-2022)
+[Calendar](https://www.w3.org/groups/cg/web-thing-protocol/calendar)
+- [TPAC 2022](https://github.com/w3c/web-thing-protocol/wiki/TPAC-2022) - 15th September 2022
 
 
