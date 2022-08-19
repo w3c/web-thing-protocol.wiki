@@ -1,0 +1,14 @@
+# Web Thing Protocol Wiki
+- [Web Thing Protocol Community Group homepage](https://www.w3.org/community/web-thing-protocol/)
+- [Charter](https://w3c.github.io/web-thing-protocol/charter)
+
+- [Mailing list](https://lists.w3.org/Archives/Public/public-web-thing-protocol/)
+- [IRC chat](irc://irc.w3.org/#web-thing-protocol)
+
+## Publications
+- [Web Thing Protocol Use Cases & Requirements](https://w3c.github.io/web-thing-protocol/requirements) (Draft)
+
+## Meetings
+- TPAC 2022
+
+
