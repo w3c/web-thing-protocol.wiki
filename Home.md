@@ -6,7 +6,8 @@
 - [IRC chat](irc://irc.w3.org/#web-thing-protocol)
 
 ## Publications
-- [Web Thing Protocol Use Cases & Requirements](https://w3c.github.io/web-thing-protocol/requirements) (Draft)
+- [Web Thing Protocol Use Cases & Requirements](https://www.w3.org/community/reports/web-thing-protocol/CG-FINAL-web-thing-protocol-requirements-20231101/)
+- [Web Thing Protocol](https://benfrancis.github.io/web-thing-protocol/) (Draft)
 
 ## Meetings
 [Calendar](https://www.w3.org/groups/cg/web-thing-protocol/calendar)
